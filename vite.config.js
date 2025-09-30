@@ -1,11 +1,8 @@
+// vite.config.js
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
 
+// ⚠️ GitHub Pages で公開するリポジトリ名をここに！
 export default defineConfig({
-  plugins: [react()],
-  base: './',
-  server: {
-    port: 3000,
-    open: true
-  }
+  base: '/your-repo-name/', // 例: '/yosonabi2/'
 })
+
